@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "warnings": [],
   "notes": [],
   "failed_steps": [],
@@ -9,8 +9,8 @@
     "RBA bond yields (F2)": "2026-11-25",
     "RBA bond lines (F16)": "2026-11-25",
     "AUD/USD": "2026-11-27",
-    "US 2-year Treasury": "2026-11-24",
-    "US 10-year Treasury": "2026-11-24",
+    "US 2-year Treasury": "2026-11-25",
+    "US 10-year Treasury": "2026-11-25",
     "CPI (RBA G1 / ABS)": "2026-10-31",
     "Unemployment (RBA H5 / ABS)": "2026-10-31",
     "US term premium (Kim-Wright)": "2026-11-20"
