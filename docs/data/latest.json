@@ -1,16 +1,11 @@
 {
   "as_at": "2026-11-27",
-  "generated_utc": "2026-11-28 20:45",
+  "generated_utc": "2026-11-29 20:42",
   "source": "ASX website",
   "cash_rate_target": 4.85,
   "target_as_of": "2026-11-26",
   "ibocr_spread_bp": 0.0,
   "futures": [
-    {
-      "month": "2026-11-01",
-      "implied_yield": 4.82,
-      "target_equivalent": 4.82
-    },
     {
       "month": "2026-12-01",
       "implied_yield": 4.845,
