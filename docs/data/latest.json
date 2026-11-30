@@ -1,6 +1,6 @@
 {
-  "as_at": "2026-11-27",
-  "generated_utc": "2026-11-30 02:33",
+  "as_at": "2026-11-30",
+  "generated_utc": "2026-11-30 16:10",
   "source": "ASX website",
   "cash_rate_target": 4.85,
   "target_as_of": "2026-11-27",
@@ -23,73 +23,73 @@
     },
     {
       "month": "2027-03-01",
-      "implied_yield": 4.83,
-      "target_equivalent": 4.83
+      "implied_yield": 4.835,
+      "target_equivalent": 4.835
     },
     {
       "month": "2027-04-01",
-      "implied_yield": 4.805,
-      "target_equivalent": 4.805
+      "implied_yield": 4.815,
+      "target_equivalent": 4.815
     },
     {
       "month": "2027-05-01",
-      "implied_yield": 4.745,
-      "target_equivalent": 4.745
+      "implied_yield": 4.755,
+      "target_equivalent": 4.755
     },
     {
       "month": "2027-06-01",
-      "implied_yield": 4.71,
-      "target_equivalent": 4.71
+      "implied_yield": 4.725,
+      "target_equivalent": 4.725
     },
     {
       "month": "2027-07-01",
-      "implied_yield": 4.645,
-      "target_equivalent": 4.645
+      "implied_yield": 4.665,
+      "target_equivalent": 4.665
     },
     {
       "month": "2027-08-01",
-      "implied_yield": 4.585,
-      "target_equivalent": 4.585
+      "implied_yield": 4.605,
+      "target_equivalent": 4.605
     },
     {
       "month": "2027-09-01",
-      "implied_yield": 4.55,
-      "target_equivalent": 4.55
+      "implied_yield": 4.555,
+      "target_equivalent": 4.555
     },
     {
       "month": "2027-10-01",
-      "implied_yield": 4.475,
-      "target_equivalent": 4.475
+      "implied_yield": 4.49,
+      "target_equivalent": 4.49
     },
     {
       "month": "2027-11-01",
-      "implied_yield": 4.39,
-      "target_equivalent": 4.39
+      "implied_yield": 4.405,
+      "target_equivalent": 4.405
     },
     {
       "month": "2027-12-01",
-      "implied_yield": 4.36,
-      "target_equivalent": 4.36
+      "implied_yield": 4.375,
+      "target_equivalent": 4.375
     },
     {
       "month": "2028-01-01",
-      "implied_yield": 4.34,
-      "target_equivalent": 4.34
+      "implied_yield": 4.355,
+      "target_equivalent": 4.355
     },
     {
       "month": "2028-02-01",
-      "implied_yield": 4.285,
-      "target_equivalent": 4.285
+      "implied_yield": 4.305,
+      "target_equivalent": 4.305
     },
     {
       "month": "2028-03-01",
-      "implied_yield": 4.28,
-      "target_equivalent": 4.28
+      "implied_yield": 4.3,
+      "target_equivalent": 4.3
     },
     {
       "month": "2028-04-01",
-      "implied_yield": 4.235,
-      "target_equivalent": 4.235
+      "implied_yield": 4.255,
+      "target_equivalent": 4.255
     }
   ],
   "meetings": [
@@ -116,91 +116,91 @@
     {
       "decision_date": "2027-03-23",
       "effective_date": "2027-03-24",
-      "implied_rate": 4.805,
+      "implied_rate": 4.815,
       "rate_before": 4.845,
-      "change_bp": -4.0,
-      "cumulative_bp": -4.5,
-      "move_fraction": -0.16,
+      "change_bp": -3.0,
+      "cumulative_bp": -3.5,
+      "move_fraction": -0.12,
       "method": "clean-month"
     },
     {
       "decision_date": "2027-05-04",
       "effective_date": "2027-05-05",
-      "implied_rate": 4.7361,
-      "rate_before": 4.805,
+      "implied_rate": 4.7461,
+      "rate_before": 4.815,
       "change_bp": -6.89,
-      "cumulative_bp": -11.39,
+      "cumulative_bp": -10.39,
       "move_fraction": -0.2756,
       "method": "formula"
     },
     {
       "decision_date": "2027-06-22",
       "effective_date": "2027-06-23",
-      "implied_rate": 4.645,
-      "rate_before": 4.7361,
-      "change_bp": -9.11,
-      "cumulative_bp": -20.5,
-      "move_fraction": -0.3644,
+      "implied_rate": 4.665,
+      "rate_before": 4.7461,
+      "change_bp": -8.11,
+      "cumulative_bp": -18.5,
+      "move_fraction": -0.3244,
       "method": "clean-month"
     },
     {
       "decision_date": "2027-08-10",
       "effective_date": "2027-08-11",
-      "implied_rate": 4.5564,
-      "rate_before": 4.645,
+      "implied_rate": 4.5764,
+      "rate_before": 4.665,
       "change_bp": -8.86,
-      "cumulative_bp": -29.36,
+      "cumulative_bp": -27.36,
       "move_fraction": -0.3543,
       "method": "formula"
     },
     {
       "decision_date": "2027-09-28",
       "effective_date": "2027-09-29",
-      "implied_rate": 4.475,
-      "rate_before": 4.5564,
-      "change_bp": -8.14,
-      "cumulative_bp": -37.5,
-      "move_fraction": -0.3257,
+      "implied_rate": 4.49,
+      "rate_before": 4.5764,
+      "change_bp": -8.64,
+      "cumulative_bp": -36.0,
+      "move_fraction": -0.3457,
       "method": "clean-month"
     },
     {
       "decision_date": "2027-11-02",
       "effective_date": "2027-11-03",
-      "implied_rate": 4.3839,
-      "rate_before": 4.475,
+      "implied_rate": 4.3989,
+      "rate_before": 4.49,
       "change_bp": -9.11,
-      "cumulative_bp": -46.61,
+      "cumulative_bp": -45.11,
       "move_fraction": -0.3643,
       "method": "formula"
     },
     {
       "decision_date": "2027-12-14",
       "effective_date": "2027-12-15",
-      "implied_rate": 4.34,
-      "rate_before": 4.3839,
+      "implied_rate": 4.355,
+      "rate_before": 4.3989,
       "change_bp": -4.39,
-      "cumulative_bp": -51.0,
+      "cumulative_bp": -49.5,
       "move_fraction": -0.1757,
       "method": "clean-month"
     },
     {
       "decision_date": "2028-02-08",
       "effective_date": "2028-02-09",
-      "implied_rate": 4.264,
-      "rate_before": 4.34,
-      "change_bp": -7.6,
-      "cumulative_bp": -58.6,
-      "move_fraction": -0.3038,
+      "implied_rate": 4.286,
+      "rate_before": 4.355,
+      "change_bp": -6.9,
+      "cumulative_bp": -56.4,
+      "move_fraction": -0.2762,
       "method": "formula"
     },
     {
       "decision_date": "2028-03-28",
       "effective_date": "2028-03-29",
-      "implied_rate": 4.235,
-      "rate_before": 4.264,
-      "change_bp": -2.9,
-      "cumulative_bp": -61.5,
-      "move_fraction": -0.1162,
+      "implied_rate": 4.255,
+      "rate_before": 4.286,
+      "change_bp": -3.1,
+      "cumulative_bp": -59.5,
+      "move_fraction": -0.1238,
       "method": "clean-month"
     }
   ],
