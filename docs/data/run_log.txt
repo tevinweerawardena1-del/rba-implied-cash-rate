@@ -2,17 +2,17 @@ RBA schedule: {2026: 8, 2027: 8, 2028: 8}
 ASX scrape attempt 1
 Futures as at 2026-11-30: 17 contracts
 RBA F1: 17 columns
-   - 'Cash Rate Target': 2011-01-04 to 2026-11-27
+   - 'Cash Rate Target': 2011-01-04 to 2026-11-30
    - 'Change in the Cash Rate Target': 2011-11-02 to 2026-11-04
-   - 'Interbank Overnight Cash Rate': 2011-01-04 to 2026-11-27
-   - 'Highest Interbank Overnight Cash Rate': 2013-05-20 to 2026-11-27
-   - 'Lowest Interbank Overnight Cash Rate': 2013-05-20 to 2026-11-27
-   - 'Volume of Cash Market Transactions': 2013-05-20 to 2026-11-27
-   - 'Number of Cash Market Transactions': 2016-05-09 to 2026-11-27
-   - 'Total Return Index': 2011-01-04 to 2026-11-30
-   - 'EOD 1-month BABs/NCDs': 2011-01-04 to 2026-11-27
-   - 'EOD 3-month BABs/NCDs': 2011-01-04 to 2026-11-27
-   - 'EOD 6-month BABs/NCDs': 2011-01-04 to 2026-11-27
+   - 'Interbank Overnight Cash Rate': 2011-01-04 to 2026-11-30
+   - 'Highest Interbank Overnight Cash Rate': 2013-05-20 to 2026-11-30
+   - 'Lowest Interbank Overnight Cash Rate': 2013-05-20 to 2026-11-30
+   - 'Volume of Cash Market Transactions': 2013-05-20 to 2026-11-30
+   - 'Number of Cash Market Transactions': 2016-05-09 to 2026-11-30
+   - 'Total Return Index': 2011-01-04 to 2026-12-01
+   - 'EOD 1-month BABs/NCDs': 2011-01-04 to 2026-11-30
+   - 'EOD 3-month BABs/NCDs': 2011-01-04 to 2026-11-30
+   - 'EOD 6-month BABs/NCDs': 2011-01-04 to 2026-11-30
    - '1-month OIS': 2011-01-04 to 2022-12-01
    - '3-month OIS': 2011-01-04 to 2022-12-01
    - '6-month OIS': 2011-01-04 to 2022-12-01
@@ -38,7 +38,7 @@ RBA F2: 5 columns
    F16 header: ['Publication date', '27-Nov-2026', '27-Nov-2026', '27-Nov-2026']
    F16 header: ['Series ID', 'FCMYAPR15D', 'FCMYOCT15D', 'FCMYJUN16D']
 RBA F16: 53 nominal bonds, maturities 2015-04-15 to 2057-06-21
-FRED DEXUSAL: 14007 obs to 2026-11-20
+FRED DEXUSAL: 14008 obs to 2026-11-23
 RBA F11.1: 23 columns
    - 'A$1=USD': 2023-01-03 to 2026-11-30
    - 'Trade-weighted Index May 1970 = 100': 2023-01-03 to 2026-11-30
@@ -61,9 +61,9 @@ RBA F11.1: 23 columns
    - 'A$1=CHF': 2023-01-03 to 2026-11-30
    - 'A$1=PHP': 2023-01-03 to 2026-11-30
    - 'A$1=SDR': 2023-01-03 to 2026-11-30
-AUD/USD: FRED to 2026-11-20, RBA to 2026-11-30, combined to 2026-11-30
-FRED DGS2: 12618 obs to 2026-11-25
-FRED DGS10: 16210 obs to 2026-11-25
+AUD/USD: FRED to 2026-11-23, RBA to 2026-11-30, combined to 2026-11-30
+FRED DGS2: 12619 obs to 2026-11-27
+FRED DGS10: 16211 obs to 2026-11-27
 FRED THREEFY10: 9208 obs to 2026-11-20
 FRED THREEFYTP10: 9208 obs to 2026-11-20
 RBA G1: 20 columns
@@ -123,7 +123,7 @@ Unemployment to 2026-10-31 (4.9%), trimmed mean to 2026-10-31 (3.8%) [RBA H5 to 
   2028-03-28: 4.255%  (-3.1bp, clean-month)
 Term premium: {'date': '2026-11-20', 'yield10': 4.9522, 'expected': 4.0634, 'tp_kw': 0.8888}
 Taylor: {'date': '2026-10-31', 'cash_rate': 4.6, 'taylor': 4.8, 'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.9} {'next_month': '2026-11-30', 'taylor_next_month': 4.8, 'smoothed_next_meeting': 4.846, 'smoothed_change_bp': -0.4, 'gap_bp': -5.0, 'rho_per_meeting': 0.922, 'inputs': {'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.9, 'unemployment_asof': '2026-10-31'}}
-Forwards 2682 days, fly 2745, real 64 quarters, US 6728
-Health: {"checked": "2026-12-01", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-11-30", "RBA cash rate & bank bills (F1)": "2026-11-27", "RBA bond yields (F2)": "2026-11-25", "RBA bond lines (F16)": "2026-11-25", "AUD/USD": "2026-11-30", "US 2-year Treasury": "2026-11-25", "US 10-year Treasury": "2026-11-25", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-10-31", "US term premium (Kim-Wright)": "2026-11-20"}}
+Forwards 2682 days, fly 2745, real 64 quarters, US 6729
+Health: {"checked": "2026-12-01", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-11-30", "RBA cash rate & bank bills (F1)": "2026-11-30", "RBA bond yields (F2)": "2026-11-25", "RBA bond lines (F16)": "2026-11-25", "AUD/USD": "2026-11-30", "US 2-year Treasury": "2026-11-27", "US 10-year Treasury": "2026-11-27", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-10-31", "US term premium (Kim-Wright)": "2026-11-20"}}
 Status: {"RBA meeting schedule": "ok", "ASX futures": "ok", "RBA F1": "ok", "RBA cash rate page": "ok", "RBA F2": "ok", "RBA F16": "ok", "FRED AUD/USD": "ok", "RBA AUD/USD (F11.1)": "ok", "FRED US 2y": "ok", "FRED US 10y": "ok", "FRED Kim-Wright 10y yield": "ok", "FRED Kim-Wright term premium": "ok", "RBA G1 (CPI)": "ok", "RBA H5 (unemployment)": "ok", "ABS unemployment (Labour Force)": "ok", "ABS monthly CPI": "ok"}
-Wrote charts: horizons=498 money=983 bonds=2745 fx=2226
+Wrote charts: horizons=498 money=984 bonds=2745 fx=2226
