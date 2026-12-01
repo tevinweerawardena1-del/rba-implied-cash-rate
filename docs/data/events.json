@@ -1,70 +1,7 @@
 {
   "_comment": "Major data and events calendar (AU and US rates), maintained by the daily 'Update data and events calendar' scheduled task. Each event: time = ISO datetime with UTC offset (release time), country = AU | US | another G10 code (NZ, CA, UK, EZ, JP, CH, NO, SE), event = name incl. reference period, expected = consensus ('' if none, shown as a dash), previous = prior reading ('' if none), priority = 1 (top-tier: RBA/FOMC decisions, CPI, unemployment, payrolls, WPI, AU GDP, national elections) | 2 (important: core measures, US GDP, PCE, employment change) | 3 (second-tier: RBA minutes, consumer sentiment/confidence, NAB business survey, PMIs, building approvals, household spending, PPI, ISM, state elections, major speeches), url = official release page. The page shows 10 events, almost all AU and US: among future events in the next 31 days it takes the 6 best AU, 2 best US and 2 best other-G10 events (priority first, then earliest), fills any shortfall from the remaining in-window events or later events, and lists them by time. Other G10 countries get only very major events: rate decisions and national elections (priority 1), headline CPI and unemployment/labour market reports (priority 2) - nothing smaller. Keep at least 14 future events (about 5-6 weeks ahead) and drop events once they have passed.",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "events": [
-    {
-      "time": "2026-12-01T09:00:00+11:00",
-      "country": "AU",
-      "event": "S&P Global Manufacturing PMI Nov (final)",
-      "expected": "",
-      "previous": "49.6",
-      "url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
-      "priority": 3
-    },
-    {
-      "time": "2026-12-01T10:30:00+11:00",
-      "country": "JP",
-      "event": "Unemployment Rate Oct",
-      "expected": "",
-      "previous": "2.4%",
-      "priority": 2,
-      "url": "https://www.stat.go.jp/english/data/roudou/"
-    },
-    {
-      "time": "2026-12-01T11:30:00+11:00",
-      "country": "AU",
-      "event": "Building Approvals Oct (m/m)",
-      "expected": "",
-      "previous": "5.1%",
-      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
-      "priority": 3
-    },
-    {
-      "time": "2026-12-01T19:15:00+11:00",
-      "country": "AU",
-      "event": "Governor Bullock Fireside Chat (ABE Dinner)",
-      "expected": "",
-      "previous": "",
-      "priority": 2,
-      "url": "https://www.rba.gov.au/speeches/"
-    },
-    {
-      "time": "2026-12-01T21:00:00+11:00",
-      "country": "EZ",
-      "event": "HICP Nov flash (y/y)",
-      "expected": "",
-      "previous": "4.0%",
-      "priority": 2,
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators"
-    },
-    {
-      "time": "2026-12-02T02:00:00+11:00",
-      "country": "US",
-      "event": "ISM Manufacturing PMI Nov",
-      "expected": "",
-      "previous": "55.5",
-      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
-      "priority": 3
-    },
-    {
-      "time": "2026-12-02T02:00:00+11:00",
-      "country": "US",
-      "event": "JOLTS Job Openings Oct",
-      "expected": "",
-      "previous": "7.5m",
-      "priority": 3,
-      "url": "https://www.bls.gov/jlt/"
-    },
     {
       "time": "2026-12-02T11:30:00+11:00",
       "country": "AU",
@@ -105,7 +42,7 @@
       "time": "2026-12-05T00:30:00+11:00",
       "country": "US",
       "event": "Unemployment Rate Nov",
-      "expected": "4.1%",
+      "expected": "",
       "previous": "4.1%",
       "priority": 2,
       "url": "https://www.bls.gov/cps/"
@@ -132,7 +69,7 @@
       "time": "2026-12-08T14:30:00+11:00",
       "country": "AU",
       "event": "RBA Cash Rate Decision",
-      "expected": "",
+      "expected": "4.85%",
       "previous": "4.85%",
       "priority": 1,
       "url": "https://www.rba.gov.au/monetary-policy/int-rate-decisions/"
@@ -276,7 +213,7 @@
       "time": "2026-12-18T00:15:00+11:00",
       "country": "EZ",
       "event": "ECB Rate Decision (deposit rate)",
-      "expected": "",
+      "expected": "2.75%",
       "previous": "2.50%",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "priority": 1
@@ -294,7 +231,7 @@
       "time": "2026-12-18T14:00:00+11:00",
       "country": "JP",
       "event": "BoJ Rate Decision (time approx.)",
-      "expected": "",
+      "expected": "1.50%",
       "previous": "1.25%",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
       "priority": 1
@@ -316,6 +253,24 @@
       "previous": "3.3%",
       "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
       "priority": 2
+    },
+    {
+      "time": "2026-12-25T10:30:00+11:00",
+      "country": "JP",
+      "event": "Unemployment Rate Nov",
+      "expected": "",
+      "previous": "2.4%",
+      "priority": 2,
+      "url": "https://www.stat.go.jp/english/data/roudou/"
+    },
+    {
+      "time": "2026-12-30T02:00:00+11:00",
+      "country": "US",
+      "event": "Conference Board Consumer Confidence Dec",
+      "expected": "",
+      "previous": "",
+      "priority": 3,
+      "url": "https://www.conference-board.org/topics/consumer-confidence"
     },
     {
       "time": "2026-12-31T06:00:00+11:00",
@@ -340,7 +295,7 @@
       "country": "US",
       "event": "ISM Manufacturing PMI Dec",
       "expected": "",
-      "previous": "",
+      "previous": "55.4",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "priority": 3
     },
@@ -349,7 +304,7 @@
       "country": "US",
       "event": "JOLTS Job Openings Nov",
       "expected": "",
-      "previous": "",
+      "previous": "7.7m",
       "priority": 3,
       "url": "https://www.bls.gov/jlt/"
     },
@@ -372,6 +327,15 @@
       "priority": 1
     },
     {
+      "time": "2027-01-06T21:00:00+11:00",
+      "country": "EZ",
+      "event": "HICP Dec flash (y/y)",
+      "expected": "",
+      "previous": "3.7%",
+      "priority": 2,
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators"
+    },
+    {
       "time": "2027-01-09T00:30:00+11:00",
       "country": "US",
       "event": "Nonfarm Payrolls Dec",
@@ -390,6 +354,15 @@
       "url": "https://www.bls.gov/cps/"
     },
     {
+      "time": "2027-01-09T00:30:00+11:00",
+      "country": "CA",
+      "event": "Unemployment Rate Dec",
+      "expected": "",
+      "previous": "",
+      "priority": 2,
+      "url": "https://www150.statcan.gc.ca/n1/en/subjects/labour/labour_force_survey"
+    },
+    {
       "time": "2027-01-11T11:30:00+11:00",
       "country": "AU",
       "event": "Trade Balance Nov",
@@ -403,7 +376,7 @@
       "country": "AU",
       "event": "Building Approvals Nov (m/m)",
       "expected": "",
-      "previous": "",
+      "previous": "-1.1%",
       "priority": 3,
       "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release"
     },
@@ -415,6 +388,24 @@
       "previous": "0.1%",
       "priority": 3,
       "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release"
+    },
+    {
+      "time": "2027-01-14T00:30:00+11:00",
+      "country": "US",
+      "event": "CPI Dec (m/m)",
+      "expected": "",
+      "previous": "",
+      "priority": 1,
+      "url": "https://www.bls.gov/cpi/"
+    },
+    {
+      "time": "2027-01-14T00:30:00+11:00",
+      "country": "US",
+      "event": "Core CPI Dec (m/m)",
+      "expected": "",
+      "previous": "",
+      "priority": 2,
+      "url": "https://www.bls.gov/cpi/"
     }
   ]
 }
