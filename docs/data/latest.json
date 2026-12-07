@@ -1,9 +1,9 @@
 {
   "as_at": "2026-12-04",
-  "generated_utc": "2026-12-06 22:03",
+  "generated_utc": "2026-12-07 02:22",
   "source": "ASX website",
   "cash_rate_target": 4.85,
-  "target_as_of": "2026-12-03",
+  "target_as_of": "2026-12-04",
   "ibocr_spread_bp": 0.0,
   "futures": [
     {
