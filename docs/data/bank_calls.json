@@ -3,7 +3,7 @@
   "banks": [
     {
       "bank": "CBA",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-08",
@@ -11,9 +11,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "CommBank newsroom (3 Dec, after September-quarter GDP of 0.3%): Belinda Allen expects a unanimous hold at 4.85% on 8 December, saying 'we expect the Board will want additional time to see the impact given the lags of monetary policy'; 'CommBank continues to expect the next move in interest rates to be down', with cuts in August and November 2027. A hike is seen as possible only if inflation stays high and the economy does not slow. Earlier (17 Nov): 'We judge December will not be a live meeting'; February 'does remain live'",
-      "as_of": "2026-12-03",
+      "note": "MPA (7 Dec, December preview): Belinda Allen says 'an on-hold decision in December is locked in for the RBA'; Luke Yeaman: 'we consider talk of rate cuts in early 2027 to be premature'. CommBank newsroom (3 Dec): 'CommBank continues to expect the next move in interest rates to be down', with cuts in August and November 2027; a hike possible only if inflation stays high and the economy does not slow. February hold inferred from the August 2027 first-cut forecast (17 Nov: February 'does remain live')",
+      "as_of": "2026-12-07",
       "sources": [
+        {
+          "label": "MPA, 7 Dec",
+          "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
+        },
         {
           "label": "CommBank, 3 Dec",
           "url": "https://www.commbank.com.au/articles/newsroom/2026/12/australias-economic-divide-widens-as-households-feel-the-squeeze.html"
@@ -21,16 +25,12 @@
         {
           "label": "Savings.com.au, 25 Nov",
           "url": "https://www.savings.com.au/news/australia-s-inflation-accelerates-to-4-9-in-october"
-        },
-        {
-          "label": "Savings.com.au, 24 Nov",
-          "url": "https://www.savings.com.au/news/inflation-tipped-to-peak-in-october"
         }
       ]
     },
     {
       "bank": "Westpac",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-08",
@@ -38,9 +38,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (6 Dec, December preview): banks expect the cash rate 'unchanged at 4.85 per cent on Tuesday (8 December)'; Luci Ellis, 'We believe October was the peak for monthly inflation, and Q4 will be the quarterly peak', seeing the 'turning point' for inflation and rates. Westpac week-ahead (via Newsquawk, 4 Dec): 'Westpac expects the RBA to pause in December.' YBR (2 Dec, forecasts as at 30 Nov): Ellis calls a December hike 'unlikely, and undesirable'; first cut August 2027. Earlier, Ryan Wells (ABC, 30 Nov): 'the MPB should remain on hold while it closely monitors the data flow'",
-      "as_of": "2026-12-06",
+      "note": "AAP (7 Dec): Luci Ellis, 'The outlook for 2027 is still likely to be one of slow growth and a weakening labour market'; AAP reports she sees the RBA needing confirmation of December-quarter inflation (due late January) before any further move in the cash rate. The Adviser (6 Dec): 'We believe October was the peak for monthly inflation, and Q4 will be the quarterly peak'. YBR (2 Dec): a further hike 'unlikely, and undesirable'; first cut August 2027. February hold inferred",
+      "as_of": "2026-12-07",
       "sources": [
+        {
+          "label": "AAP, 7 Dec",
+          "url": "https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold"
+        },
         {
           "label": "The Adviser, 6 Dec",
           "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
@@ -48,16 +52,12 @@
         {
           "label": "YBR, 2 Dec",
           "url": "https://ybr.com.au/articles/rates-to-hold-again-in-december/"
-        },
-        {
-          "label": "ABC, 30 Nov",
-          "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
         }
       ]
     },
     {
       "bank": "NAB",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-08",
@@ -65,9 +65,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (6 Dec, December preview): 'Our view remains that the RBA is done hiking. We continue to expect 50bp of cuts next year, beginning in August', with risks skewed to 75bp 'should labour market conditions threaten a more disorderly deterioration'; banks expect the cash rate 'unchanged at 4.85 per cent on Tuesday'. Earlier, Aussie (30 Nov): Sally Auld says policy is 'genuinely restrictive'; cash rate held at 4.85% until August 2027",
-      "as_of": "2026-12-06",
+      "note": "MPA (7 Dec, December preview): Sally Auld, 'We think the RBA are done'. The Adviser (6 Dec): 'Our view remains that the RBA is done hiking. We continue to expect 50bp of cuts next year, beginning in August', with risks skewed to 75bp. Reuters poll (via investingLive, 6 Dec): NAB says evidence of moderating inflation will not be available in H1 2027. February hold inferred",
+      "as_of": "2026-12-07",
       "sources": [
+        {
+          "label": "MPA, 7 Dec",
+          "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
+        },
         {
           "label": "The Adviser, 6 Dec",
           "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
@@ -75,16 +79,12 @@
         {
           "label": "Aussie, 30 Nov",
           "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/"
-        },
-        {
-          "label": "Savings.com.au, 25 Nov",
-          "url": "https://www.savings.com.au/news/australia-s-inflation-accelerates-to-4-9-in-october"
         }
       ]
     },
     {
       "bank": "ANZ",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-06",
@@ -92,9 +92,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (6 Dec, December preview): Adam Boyton, 'There is no prospect of a change in interest rates at the coming week's RBA Monetary Policy Board (MPB) meeting'; 'We continue to see the first RBA rate cut in June 2027, followed by a cut in August and further easing in February 2028, taking the cash rate to 4.10'. Earlier, Aussie (30 Nov): Boyton flagged some risk of a hike in December or, less likely, February if inflation expectations rise",
-      "as_of": "2026-12-06",
+      "note": "MPA (7 Dec, December preview): ANZ's 'decision to bring forward its first rate cut to June 2027' makes it 'the most dovish of the four'. The Adviser (6 Dec): Adam Boyton, 'There is no prospect of a change in interest rates at the coming week's RBA Monetary Policy Board (MPB) meeting'; 'We continue to see the first RBA rate cut in June 2027, followed by a cut in August and further easing in February 2028, taking the cash rate to 4.10'. February hold inferred",
+      "as_of": "2026-12-07",
       "sources": [
+        {
+          "label": "MPA, 7 Dec",
+          "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
+        },
         {
           "label": "The Adviser, 6 Dec",
           "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
@@ -102,16 +106,12 @@
         {
           "label": "Aussie, 30 Nov",
           "url": "https://www.aussie.com.au/insights/news/expert-predictions-rba-rates/"
-        },
-        {
-          "label": "MPA, 26 Nov",
-          "url": "https://www.mpamag.com/au/news/general/october-inflation-data-wont-push-rates-higher-economists-say/598848"
         }
       ]
     },
     {
       "bank": "AMP",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-08",
@@ -120,7 +120,7 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "Shane Oliver (AMP weekly update, 4 Dec): 'we expect the RBA to leave rates on hold at its final meeting of the year on Tuesday. But it's likely to retain a mild tightening bias for now'; the RBA is likely to 'leave the cash rate on hold at 4.85% through the first half of next year, but in the second half weak growth, rising unemployment and cooling inflation is likely to see the RBA start cutting rates – probably around August.' Earlier (27 Nov): 'another rate hike can't be ruled out'. 25bp cut size assumed",
+      "note": "Shane Oliver (AMP weekly update, 4 Dec): 'we expect the RBA to leave rates on hold at its final meeting of the year on Tuesday. But it's likely to retain a mild tightening bias for now'; the RBA is likely to 'leave the cash rate on hold at 4.85% through the first half of next year, but in the second half weak growth, rising unemployment and cooling inflation is likely to see the RBA start cutting rates – probably around August.' Earlier (27 Nov): 'another rate hike can't be ruled out'. 25bp cut size assumed. February 2027 hold inferred (cash rate on hold 'through the first half of next year')",
       "as_of": "2026-12-04",
       "sources": [
         {
@@ -139,7 +139,7 @@
     },
     {
       "bank": "UBS",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-08",
@@ -147,7 +147,7 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "ABC (25 Nov, after October CPI at 4.9%): 'Economists at UBS, on the other hand, still expect the RBA to cut interest rates in August 2027'; UBS sees some risk of a February hike, but the board split with 'dovish external board members' makes a hike unlikely. Earlier, George Tharenou (19 Nov): 'We now expect the first rate cut of -25bps in Aug-27 (was Nov-27)' and 'an easing cycle of -75bps'. December hold inferred",
+      "note": "ABC (25 Nov, after October CPI at 4.9%): 'Economists at UBS, on the other hand, still expect the RBA to cut interest rates in August 2027'; UBS sees some risk of a February hike, but the board split with 'dovish external board members' makes a hike unlikely. Earlier, George Tharenou (19 Nov): 'We now expect the first rate cut of -25bps in Aug-27 (was Nov-27)' and 'an easing cycle of -75bps'. December and February holds inferred",
       "as_of": "2026-11-25",
       "sources": [
         {
@@ -166,7 +166,7 @@
     },
     {
       "bank": "Goldman Sachs",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
         "month": "2027-11",
@@ -175,7 +175,7 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "Goldman Sachs (Pound Sterling Live, 20 Nov, new outlook; analyst not named): cash rate held at 4.85% 'until the fourth quarter of 2027', then lowered to 3.6% by end-2028; market pricing of about 4.4% called 'too hawkish'. Earlier (17 Nov): says the cash rate has peaked. December hold inferred. Month (November, first Q4 2027 meeting) and 25bp first-cut size assumed",
+      "note": "Goldman Sachs (Pound Sterling Live, 20 Nov, new outlook; analyst not named): cash rate held at 4.85% 'until the fourth quarter of 2027', then lowered to 3.6% by end-2028; market pricing of about 4.4% called 'too hawkish'. Earlier (17 Nov): says the cash rate has peaked. December and February holds inferred. Month (November, first Q4 2027 meeting) and 25bp first-cut size assumed",
       "as_of": "2026-11-20",
       "sources": [
         {
@@ -194,10 +194,10 @@
     },
     {
       "bank": "Pendal",
-      "next_meeting": "2026-12-08",
+      "next_meeting": "2027-02-09",
       "call": null,
       "next_change": null,
-      "note": "Tim Hext (19 Nov): no explicit December call; 'The Reserve Bank is achieving much earlier than expected what it set out to do with the five rate hikes this year' and 'will be cautious until inflation starts turning'; notes markets price a full cut by August 2027 and 'If rate cuts begin next year the cycle will be deeper than just two cuts'. No own timing published. Earlier, Steve Campbell (3 Nov): 'Further tightening can't be ruled out'",
+      "note": "Tim Hext (19 Nov): no explicit December call; 'The Reserve Bank is achieving much earlier than expected what it set out to do with the five rate hikes this year' and 'will be cautious until inflation starts turning'; notes markets price a full cut by August 2027 and 'If rate cuts begin next year the cycle will be deeper than just two cuts'. No own timing published. Earlier, Steve Campbell (3 Nov): 'Further tightening can't be ruled out'. No published call for the 9 February 2027 meeting",
       "as_of": "2026-11-19",
       "sources": [
         {
