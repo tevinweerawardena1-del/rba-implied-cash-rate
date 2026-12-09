@@ -11,9 +11,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "MPA (8 Dec, after the RBA held at 4.85%): Belinda Allen expects cuts in August and November 2027, taking the cash rate to 4.35%, provided the economy slows as expected and inflation eases. Domain (8 Dec): CBA 'still sees a risk of another hike next year if inflation regains strength'. MPA (7 Dec): Luke Yeaman, 'we consider talk of rate cuts in early 2027 to be premature'. February hold inferred from the August 2027 first-cut forecast",
-      "as_of": "2026-12-08",
+      "note": "Broker Daily (9 Dec): CBA economics, 'We see the RBA on hold from here until rate cuts in August and November 2027.' MPA (8 Dec, after the RBA held at 4.85%): Belinda Allen expects cuts in August and November 2027, taking the cash rate to 4.35%, provided the economy slows as expected and inflation eases. Domain (8 Dec): CBA 'still sees a risk of another hike next year if inflation regains strength'. MPA (7 Dec): Luke Yeaman, 'we consider talk of rate cuts in early 2027 to be premature'. February hold inferred from the August 2027 first-cut forecast",
+      "as_of": "2026-12-09",
       "sources": [
+        {
+          "label": "Broker Daily, 9 Dec",
+          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
+        },
         {
           "label": "MPA, 8 Dec",
           "url": "https://www.mpamag.com/au/news/general/as-rba-presses-pause-the-spotlight-finally-moves-from-inflation/600258"
@@ -21,10 +25,6 @@
         {
           "label": "Domain, 8 Dec",
           "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
-        },
-        {
-          "label": "MPA, 7 Dec",
-          "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
         }
       ]
     },
@@ -38,9 +38,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "Pound Sterling Live (8 Dec, after the RBA held at 4.85%): Luci Ellis, 'The decision solidifies our view that the RBA is likely done hiking rates'; Westpac sees the first cut in August 2027. MPA (8 Dec): a further increase 'would be unlikely and – we would argue – undesirable'. AAP (7 Dec): Ellis sees the RBA needing December-quarter inflation (due late January) before any further move. February hold inferred",
-      "as_of": "2026-12-08",
+      "note": "Broker Daily (9 Dec): Luci Ellis, 'Our existing view that the rate cuts will most likely start in August 2027 remains our expectation.' Pound Sterling Live (8 Dec, after the RBA held at 4.85%): Luci Ellis, 'The decision solidifies our view that the RBA is likely done hiking rates'; Westpac sees the first cut in August 2027. MPA (8 Dec): a further increase 'would be unlikely and – we would argue – undesirable'. AAP (7 Dec): Ellis sees the RBA needing December-quarter inflation (due late January) before any further move. February hold inferred",
+      "as_of": "2026-12-09",
       "sources": [
+        {
+          "label": "Broker Daily, 9 Dec",
+          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
+        },
         {
           "label": "Pound Sterling Live, 8 Dec",
           "url": "https://www.poundsterlinglive.com/aud/24011-australian-dollar-rba-rate-cuts-nab-business-survey-jobs-pound-to-aud"
@@ -48,10 +52,6 @@
         {
           "label": "MPA, 8 Dec",
           "url": "https://www.mpamag.com/au/news/general/as-rba-presses-pause-the-spotlight-finally-moves-from-inflation/600258"
-        },
-        {
-          "label": "AAP, 7 Dec",
-          "url": "https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold"
         }
       ]
     },
@@ -65,9 +65,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "MPA (8 Dec, after the RBA held at 4.85%): Sally Auld, 'We think the RBA are done'; NAB pencils in an August 2027 first cut. Domain (8 Dec): 'NAB expects rates to remain at 4.85 per cent until August 2027, when easing will begin.' The Adviser (6 Dec): 50bp of cuts in 2027 beginning in August, risks skewed to 75bp. February hold inferred",
-      "as_of": "2026-12-08",
+      "note": "Broker Daily (9 Dec): Sally Auld, 'NAB continues to expect 50 bp of cuts in 2027.' MPA (8 Dec, after the RBA held at 4.85%): Sally Auld, 'We think the RBA are done'; NAB pencils in an August 2027 first cut. Domain (8 Dec): 'NAB expects rates to remain at 4.85 per cent until August 2027, when easing will begin.' The Adviser (6 Dec): 50bp of cuts in 2027 beginning in August, risks skewed to 75bp. February hold inferred",
+      "as_of": "2026-12-09",
       "sources": [
+        {
+          "label": "Broker Daily, 9 Dec",
+          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
+        },
         {
           "label": "MPA, 8 Dec",
           "url": "https://www.mpamag.com/au/news/general/as-rba-presses-pause-the-spotlight-finally-moves-from-inflation/600258"
@@ -75,10 +79,6 @@
         {
           "label": "Domain, 8 Dec",
           "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
-        },
-        {
-          "label": "The Adviser, 6 Dec",
-          "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
         }
       ]
     },
@@ -92,9 +92,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "MPA (8 Dec, after the RBA held at 4.85%): Adam Boyton sees 25bp cuts in June 2027, August 2027 and February 2028, with the economy softening 'potentially quite quickly'. Domain (8 Dec): Sophia Angala, 'We think that the RBA is going to likely go in June rather than following a meeting in August'; cash rate to 4.10% by February 2028. The Adviser (6 Dec): 'no prospect of a change' at the December meeting. February hold inferred",
-      "as_of": "2026-12-08",
+      "note": "Broker Daily (9 Dec): Adam Boyton, 'we expect the RBA to cut the cash rate in June 2027 by 25 bp', followed by August 2027 and February 2028 cuts. MPA (8 Dec, after the RBA held at 4.85%): Adam Boyton sees 25bp cuts in June 2027, August 2027 and February 2028, with the economy softening 'potentially quite quickly'. Domain (8 Dec): Sophia Angala, 'We think that the RBA is going to likely go in June rather than following a meeting in August'; cash rate to 4.10% by February 2028. The Adviser (6 Dec): 'no prospect of a change' at the December meeting. February hold inferred",
+      "as_of": "2026-12-09",
       "sources": [
+        {
+          "label": "Broker Daily, 9 Dec",
+          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
+        },
         {
           "label": "MPA, 8 Dec",
           "url": "https://www.mpamag.com/au/news/general/as-rba-presses-pause-the-spotlight-finally-moves-from-inflation/600258"
@@ -102,10 +106,6 @@
         {
           "label": "Domain, 8 Dec",
           "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/"
-        },
-        {
-          "label": "The Adviser, 6 Dec",
-          "url": "https://www.theadviser.com.au/borrower/49361-december-rate-hold-expected-but-what-comes-next"
         }
       ]
     },
@@ -147,9 +147,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "ABC (25 Nov, after October CPI at 4.9%): 'Economists at UBS, on the other hand, still expect the RBA to cut interest rates in August 2027'; UBS sees some risk of a February hike, but the board split with 'dovish external board members' makes a hike unlikely. Earlier, George Tharenou (19 Nov): 'We now expect the first rate cut of -25bps in Aug-27 (was Nov-27)' and 'an easing cycle of -75bps'. December and February holds inferred",
-      "as_of": "2026-11-25",
+      "note": "The Nightly (4 Dec): George Tharenou's team expects the RBA to keep rates high through the first half of 2027 and 'will be able to cut interest rates in August 2027' if inflation eases as forecast; Tharenou acknowledges 'substantial risk'. ABC (25 Nov, after October CPI at 4.9%): 'Economists at UBS, on the other hand, still expect the RBA to cut interest rates in August 2027'; UBS sees some risk of a February hike, but the board split with 'dovish external board members' makes a hike unlikely. Earlier, George Tharenou (19 Nov): 'We now expect the first rate cut of -25bps in Aug-27 (was Nov-27)' and 'an easing cycle of -75bps'. December and February holds inferred",
+      "as_of": "2026-12-04",
       "sources": [
+        {
+          "label": "The Nightly, 4 Dec",
+          "url": "https://thenightly.com.au/politics/ubs-warns-australia-faces-recession-like-economy-in-2027-c-23250938"
+        },
         {
           "label": "ABC, 25 Nov",
           "url": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668"
@@ -157,10 +161,6 @@
         {
           "label": "Business Recorder (Reuters), 19 Nov",
           "url": "https://www.brecorder.com/news/40449698/australian-dollar-falls-after-weak-jobs-data-bonds-rally-on-rate-cut-hopes"
-        },
-        {
-          "label": "investingLive (via SwingFish), 13 Nov",
-          "url": "https://www.swingfish.trade/blog/market-news/ubs-sees-no-rba-cuts-until-late-2027-as-ai-boom-fuels-inflation-growth-slowing-to-1-4-442144/"
         }
       ]
     },
