@@ -667,8 +667,9 @@ function renderBanks() {
       : `<span class="${cls}">${word}</span>`;
   };
   const rows = list.map((b) => {
-    // A call is only shown if it refers to the upcoming meeting; otherwise it is out of date.
-    const current = b.call && b.next_meeting === nextIso;
+    // A call is shown if it refers to the upcoming meeting (or a later one); a call for a
+    // meeting that has already happened is out of date.
+    const current = b.call && (!nextIso || b.next_meeting >= nextIso);
     const meetCell = current ? tag(b.call, (b.sources || [])[0])
       : `<span class="muted">${b.call ? "Awaiting update since " + fmtDate(b.next_meeting, { day: "numeric", month: "short" }) + " meeting" : "No published call"}</span>`;
     const nc = b.next_change;

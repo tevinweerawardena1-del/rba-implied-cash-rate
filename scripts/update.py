@@ -17,7 +17,7 @@ import argparse
 import json
 import sys
 import traceback
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time as dtime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
@@ -146,6 +146,16 @@ def run(backfill: bool):
         announced.setdefault(eff, float(d["rate"]))
     before = f1_last = target.last_date
     target = extend_target(target, announced)
+    # A hold never appears on the cash rate page (it lists changes only). Once a
+    # meeting's decision is out (2:30pm Sydney, plus a buffer) and the page was read,
+    # carry the current target to that meeting's effective date so it counts as done.
+    syd = ZoneInfo("Australia/Sydney")
+    now_syd = datetime.now(syd)
+    if page and target.last_date:
+        for m in meetings:
+            eff = m + timedelta(days=1)
+            if eff > target.last_date and datetime.combine(m, dtime(15, 0), syd) <= now_syd:
+                target = extend_target(target, {eff: target.on_or_before(target.last_date)[1]})
     if target.last_date != before:
         print(f"Cash rate target extended past F1 ({before}) to {target.last_date}: "
               f"{target.on_or_before(target.last_date)[1]}%")
@@ -221,6 +231,10 @@ def run(backfill: bool):
     pd.DataFrame(horizon_rows).to_csv(DATA / "implied_horizons.csv", index=False)
 
     tgt, tgt_asof, spread = rate_inputs(target, ibocr, as_at)
+    # Decisions announced after the latest futures settlement still count: treat
+    # every meeting up to the latest known target date as done.
+    if target.last_date and target.last_date > tgt_asof:
+        tgt_asof, tgt = target.last_date, target.on_or_before(target.last_date)[1]
     fut = fh[as_at]
     results = results_as_dicts(implied_path(fut, tgt, tgt_asof, spread, meetings))
     last_month = max(fut)
