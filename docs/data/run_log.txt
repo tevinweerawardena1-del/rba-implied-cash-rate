@@ -2,17 +2,17 @@ RBA schedule: {2026: 8, 2027: 8, 2028: 8}
 ASX scrape attempt 1
 Futures as at 2026-12-09: 18 contracts
 RBA F1: 17 columns
-   - 'Cash Rate Target': 2011-01-04 to 2026-12-08
+   - 'Cash Rate Target': 2011-01-04 to 2026-12-09
    - 'Change in the Cash Rate Target': 2011-11-02 to 2026-11-04
-   - 'Interbank Overnight Cash Rate': 2011-01-04 to 2026-12-08
-   - 'Highest Interbank Overnight Cash Rate': 2013-05-20 to 2026-12-08
-   - 'Lowest Interbank Overnight Cash Rate': 2013-05-20 to 2026-12-08
-   - 'Volume of Cash Market Transactions': 2013-05-20 to 2026-12-08
-   - 'Number of Cash Market Transactions': 2016-05-09 to 2026-12-08
-   - 'Total Return Index': 2011-01-04 to 2026-12-09
-   - 'EOD 1-month BABs/NCDs': 2011-01-04 to 2026-12-08
-   - 'EOD 3-month BABs/NCDs': 2011-01-04 to 2026-12-08
-   - 'EOD 6-month BABs/NCDs': 2011-01-04 to 2026-12-08
+   - 'Interbank Overnight Cash Rate': 2011-01-04 to 2026-12-09
+   - 'Highest Interbank Overnight Cash Rate': 2013-05-20 to 2026-12-09
+   - 'Lowest Interbank Overnight Cash Rate': 2013-05-20 to 2026-12-09
+   - 'Volume of Cash Market Transactions': 2013-05-20 to 2026-12-09
+   - 'Number of Cash Market Transactions': 2016-05-09 to 2026-12-09
+   - 'Total Return Index': 2011-01-04 to 2026-12-10
+   - 'EOD 1-month BABs/NCDs': 2011-01-04 to 2026-12-09
+   - 'EOD 3-month BABs/NCDs': 2011-01-04 to 2026-12-09
+   - 'EOD 6-month BABs/NCDs': 2011-01-04 to 2026-12-09
    - '1-month OIS': 2011-01-04 to 2022-12-01
    - '3-month OIS': 2011-01-04 to 2022-12-01
    - '6-month OIS': 2011-01-04 to 2022-12-01
@@ -20,7 +20,6 @@ RBA F1: 17 columns
    - '3- month Treasury Note': 2011-01-04 to 2013-05-17
    - '6- month Treasury Note': 2011-03-10 to 2011-03-25
 RBA cash rate page: latest 2026-12-09 = 4.85%
-Cash rate target extended past F1 (2026-12-08) to 2026-12-09: 4.85%
 RBA F2: 5 columns
    - 'Australian Government 2 year bond': 2013-09-02 to 2026-12-02
    - 'Australian Government 3 year bond': 2013-09-02 to 2026-12-02
@@ -125,6 +124,6 @@ Unemployment to 2026-10-31 (4.9%), trimmed mean to 2026-10-31 (3.8%) [RBA H5 to 
 Term premium: {'date': '2026-12-04', 'yield10': 5.0093, 'expected': 4.1045, 'tp_kw': 0.9048}
 Taylor: {'date': '2026-10-31', 'cash_rate': 4.6, 'taylor': 4.8, 'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.9} {'next_month': '2026-11-30', 'taylor_next_month': 4.8, 'smoothed_next_meeting': 4.846, 'smoothed_change_bp': -0.4, 'gap_bp': -5.0, 'rho_per_meeting': 0.922, 'inputs': {'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.9, 'unemployment_asof': '2026-10-31'}}
 Forwards 2687 days, fly 2750, real 64 quarters, US 6736
-Health: {"checked": "2026-12-10", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-12-09", "RBA cash rate & bank bills (F1)": "2026-12-08", "RBA bond yields (F2)": "2026-12-02", "RBA bond lines (F16)": "2026-12-02", "AUD/USD": "2026-12-09", "US 2-year Treasury": "2026-12-08", "US 10-year Treasury": "2026-12-08", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-10-31", "US term premium (Kim-Wright)": "2026-12-04"}}
+Health: {"checked": "2026-12-10", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-12-09", "RBA cash rate & bank bills (F1)": "2026-12-09", "RBA bond yields (F2)": "2026-12-02", "RBA bond lines (F16)": "2026-12-02", "AUD/USD": "2026-12-09", "US 2-year Treasury": "2026-12-08", "US 10-year Treasury": "2026-12-08", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-10-31", "US term premium (Kim-Wright)": "2026-12-04"}}
 Status: {"RBA meeting schedule": "ok", "ASX futures": "ok", "RBA F1": "ok", "RBA cash rate page": "ok", "RBA F2": "ok", "RBA F16": "ok", "FRED AUD/USD": "ok", "RBA AUD/USD (F11.1)": "ok", "FRED US 2y": "ok", "FRED US 10y": "ok", "FRED Kim-Wright 10y yield": "ok", "FRED Kim-Wright term premium": "ok", "RBA G1 (CPI)": "ok", "RBA H5 (unemployment)": "ok", "ABS unemployment (Labour Force)": "ok", "ABS monthly CPI": "ok"}
-Wrote charts: horizons=505 money=990 bonds=2750 fx=2232
+Wrote charts: horizons=505 money=991 bonds=2750 fx=2232
