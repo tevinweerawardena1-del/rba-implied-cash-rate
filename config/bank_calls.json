@@ -120,9 +120,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "Shane Oliver (AMP weekly update, 4 Dec): 'we expect the RBA to leave rates on hold at its final meeting of the year on Tuesday. But it's likely to retain a mild tightening bias for now'; the RBA is likely to 'leave the cash rate on hold at 4.85% through the first half of next year, but in the second half weak growth, rising unemployment and cooling inflation is likely to see the RBA start cutting rates – probably around August.' Earlier (27 Nov): 'another rate hike can't be ruled out'. 25bp cut size assumed. February 2027 hold inferred (cash rate on hold 'through the first half of next year')",
-      "as_of": "2026-12-04",
+      "note": "Shane Oliver (AMP weekly update, 11 Dec, after the RBA held on 8 Dec): the RBA will 'probably be on hold through the first half of next year' and 'will be able to start cutting around August' as weak growth, rising unemployment and cooling inflation take hold. (The page gives the hold level as 3.85%, apparently a typo for 4.85%.) Earlier (4 Dec): expected a hold in December with 'a mild tightening bias for now'. 25bp cut size assumed. February 2027 hold inferred (on hold 'through the first half of next year')",
+      "as_of": "2026-12-11",
       "sources": [
+        {
+          "label": "AMP weekly update, 11 Dec",
+          "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-11-12-2026"
+        },
         {
           "label": "AMP weekly update, 4 Dec",
           "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-4-12-2026-amp"
@@ -130,10 +134,6 @@
         {
           "label": "Livewire (AMP weekly), 27 Nov",
           "url": "https://www.livewiremarkets.com/wires/shares-bounce-as-huang-returns-to-nvidia-but-the-correction-may-not-be-over"
-        },
-        {
-          "label": "Livewire (AMP weekly), 20 Nov",
-          "url": "https://www.livewiremarkets.com/wires/is-the-music-about-to-stop-for-australia-s-economy"
         }
       ]
     },
