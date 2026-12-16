@@ -65,9 +65,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser / The Nightly (14 Dec): NAB brings its first cut forward to May 2027 (from August) and doubles 2027 easing to 100bp (four cuts), taking the cash rate to 3.85% by end-2027: 'We now forecast 100bp of easing next year, starting in May', citing 'growing evidence that slowing in the economy picked up pace in Q4 2026'. The Nightly: 'Cutting rates in February seems a stretch given it will be unlikely the RBA will have enough confidence'; NAB cautions against a cut as early as February or March. Yahoo Finance (14 Dec): 'Commencing the easing cycle in May appears to be a reasonable forecast, in our view.' Earlier (9 Dec): 50bp of cuts from August 2027",
-      "as_of": "2026-12-14",
+      "note": "MPA (15 Dec): NAB 'now expects the Reserve Bank of Australia (RBA) to cut the cash rate by 100 basis points in 2027. Its economists see easing starting in May, rather than August'; 'NAB therefore considers a February cut a stretch', and cuts could slip to the second half of 2027 if the labour market stays balanced or housing picks up. The Adviser / The Nightly (14 Dec): four cuts taking the cash rate to 3.85% by end-2027, citing 'growing evidence that slowing in the economy picked up pace in Q4 2026'. Earlier (9 Dec): 50bp of cuts from August 2027",
+      "as_of": "2026-12-15",
       "sources": [
+        {
+          "label": "MPA, 15 Dec",
+          "url": "https://www.mpamag.com/au/news/general/nab-makes-sharply-dovish-turn-in-rba-outlook/601012"
+        },
         {
           "label": "The Adviser, 14 Dec",
           "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
@@ -75,10 +79,6 @@
         {
           "label": "The Nightly, 14 Dec",
           "url": "https://thenightly.com.au/australia/interest-rates-nab-predicts-four-rba-cuts-in-2027-starting-in-may-as-unemployment-rises-c-23294541"
-        },
-        {
-          "label": "Broker Daily, 9 Dec",
-          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
         }
       ]
     },
