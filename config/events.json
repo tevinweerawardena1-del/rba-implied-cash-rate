@@ -1,43 +1,7 @@
 {
   "_comment": "Major data and events calendar (AU and US rates), maintained by the daily 'Update data and events calendar' scheduled task. Each event: time = ISO datetime with UTC offset (release time), country = AU | US | another G10 code (NZ, CA, UK, EZ, JP, CH, NO, SE), event = name incl. reference period, expected = consensus ('' if none, shown as a dash), previous = prior reading ('' if none), priority = 1 (top-tier: RBA/FOMC decisions, CPI, unemployment, payrolls, WPI, AU GDP, national elections) | 2 (important: core measures, US GDP, PCE, employment change) | 3 (second-tier: RBA minutes, consumer sentiment/confidence, NAB business survey, PMIs, building approvals, household spending, PPI, ISM, state elections, major speeches), url = official release page. The page shows 10 events, almost all AU and US: among future events in the next 31 days it takes the 6 best AU, 2 best US and 2 best other-G10 events (priority first, then earliest), fills any shortfall from the remaining in-window events or later events, and lists them by time. Other G10 countries get only very major events: rate decisions and national elections (priority 1), headline CPI and unemployment/labour market reports (priority 2) - nothing smaller. Keep at least 14 future events (about 5-6 weeks ahead) and drop events once they have passed.",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "events": [
-    {
-      "time": "2026-12-16T09:00:00+11:00",
-      "country": "AU",
-      "event": "S&P Global Manufacturing PMI Dec (flash)",
-      "expected": "",
-      "previous": "49.1",
-      "url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
-      "priority": 3
-    },
-    {
-      "time": "2026-12-16T18:00:00+11:00",
-      "country": "UK",
-      "event": "CPI Nov (y/y)",
-      "expected": "3.7%",
-      "previous": "3.6%",
-      "priority": 2,
-      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices"
-    },
-    {
-      "time": "2026-12-16T19:30:00+11:00",
-      "country": "SE",
-      "event": "Riksbank Rate Decision",
-      "expected": "2.00%",
-      "previous": "2.00%",
-      "url": "https://www.riksbank.se/en-gb/monetary-policy/",
-      "priority": 2
-    },
-    {
-      "time": "2026-12-17T00:30:00+11:00",
-      "country": "US",
-      "event": "Retail Sales Nov (m/m)",
-      "expected": "0.0%",
-      "previous": "0.2%",
-      "url": "https://www.census.gov/retail/index.html",
-      "priority": 3
-    },
     {
       "time": "2026-12-17T11:00:00+11:00",
       "country": "AU",
@@ -255,7 +219,7 @@
       "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release"
     },
     {
-      "time": "2027-01-11T11:30:00+11:00",
+      "time": "2027-01-12T11:30:00+11:00",
       "country": "AU",
       "event": "Building Approvals Nov (m/m)",
       "expected": "",
@@ -264,7 +228,7 @@
       "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release"
     },
     {
-      "time": "2027-01-12T11:30:00+11:00",
+      "time": "2027-01-13T11:30:00+11:00",
       "country": "AU",
       "event": "Household Spending Nov (m/m)",
       "expected": "",
@@ -295,7 +259,7 @@
       "country": "US",
       "event": "Retail Sales Dec (m/m)",
       "expected": "",
-      "previous": "",
+      "previous": "0.0%",
       "priority": 3,
       "url": "https://www.census.gov/retail/index.html"
     },
@@ -322,7 +286,7 @@
       "country": "UK",
       "event": "CPI Dec (y/y)",
       "expected": "",
-      "previous": "",
+      "previous": "3.6%",
       "priority": 2,
       "url": "https://www.ons.gov.uk/economy/inflationandpriceindices"
     },
@@ -345,6 +309,15 @@
       "priority": 1
     },
     {
+      "time": "2027-01-22T10:30:00+11:00",
+      "country": "JP",
+      "event": "CPI Dec (y/y)",
+      "expected": "",
+      "previous": "",
+      "priority": 2,
+      "url": "https://www.stat.go.jp/english/data/cpi/"
+    },
+    {
       "time": "2027-01-22T14:00:00+11:00",
       "country": "JP",
       "event": "BoJ Rate Decision (time approx.)",
@@ -361,6 +334,15 @@
       "previous": "-19",
       "priority": 3,
       "url": "https://www.nab.com.au/news/economy-markets"
+    },
+    {
+      "time": "2027-01-26T08:45:00+11:00",
+      "country": "NZ",
+      "event": "CPI Q4 (y/y)",
+      "expected": "",
+      "previous": "3.7%",
+      "priority": 2,
+      "url": "https://www.stats.govt.nz/indicators/consumers-price-index-cpi/"
     },
     {
       "time": "2027-01-27T11:30:00+11:00",
@@ -406,6 +388,15 @@
       "previous": "4.00-4.25%",
       "priority": 1,
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "time": "2027-01-29T00:30:00+11:00",
+      "country": "US",
+      "event": "Core PCE Dec (y/y)",
+      "expected": "",
+      "previous": "",
+      "priority": 2,
+      "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
     },
     {
       "time": "2027-01-29T11:30:00+11:00",
