@@ -11,9 +11,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (14 Dec): CBA still expects two cuts in 2027, in August and November. Yahoo Finance (14 Dec): Luke Yeaman said 'if inflation does not show material signs of easing, there could actually be another hike in February' (to 5.10%). Broker Daily (9 Dec): 'We see the RBA on hold from here until rate cuts in August and November 2027.' MPA (8 Dec): Belinda Allen expects cuts in August and November 2027, taking the cash rate to 4.35%. February hold inferred from the August 2027 first-cut forecast, with hike risk flagged",
-      "as_of": "2026-12-14",
+      "note": "Australian Broker (15 Dec): CBA still expects two cuts in 2027, in August and November, leaving the cash rate at 4.35%; 'another increase in February remains possible if inflation does not ease'. Yahoo Finance (14 Dec): Luke Yeaman said 'if inflation does not show material signs of easing, there could actually be another hike in February' (to 5.10%). Broker Daily (9 Dec): 'We see the RBA on hold from here until rate cuts in August and November 2027.' February hold inferred from the August 2027 first-cut forecast, with hike risk flagged",
+      "as_of": "2026-12-15",
       "sources": [
+        {
+          "label": "Australian Broker, 15 Dec",
+          "url": "https://www.brokernews.com.au/news/breaking-news/nab-breaks-from-pack-with-fourcut-call-290481.aspx"
+        },
         {
           "label": "The Adviser, 14 Dec",
           "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
@@ -21,10 +25,6 @@
         {
           "label": "Yahoo Finance, 14 Dec",
           "url": "https://au.finance.yahoo.com/news/nab-forecasts-four-interest-rate-cuts-in-2027-going-against-other-major-banks-000115549.html"
-        },
-        {
-          "label": "Broker Daily, 9 Dec",
-          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
         }
       ]
     },
@@ -38,9 +38,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (14 Dec): Westpac still sees the first cut in August 2027, with the cash rate at 4.35% by December 2027. Westpac newsroom (9 Dec): 'Westpac continues to expect the first interest rate cut in August 2027'; the RBA 'appears to' have finished raising rates. Broker Daily (9 Dec): Luci Ellis, 'Our existing view that the rate cuts will most likely start in August 2027 remains our expectation.' February hold inferred",
-      "as_of": "2026-12-14",
+      "note": "Australian Broker (15 Dec): Westpac still tips the first cut in August 2027, with two cuts in 2027 leaving the cash rate at 4.35%. The Adviser (14 Dec): cash rate at 4.35% by December 2027. Westpac newsroom (9 Dec): 'Westpac continues to expect the first interest rate cut in August 2027'; the RBA 'appears to' have finished raising rates. February hold inferred",
+      "as_of": "2026-12-15",
       "sources": [
+        {
+          "label": "Australian Broker, 15 Dec",
+          "url": "https://www.brokernews.com.au/news/breaking-news/nab-breaks-from-pack-with-fourcut-call-290481.aspx"
+        },
         {
           "label": "The Adviser, 14 Dec",
           "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
@@ -48,10 +52,6 @@
         {
           "label": "Westpac, 9 Dec",
           "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/"
-        },
-        {
-          "label": "Broker Daily, 9 Dec",
-          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
         }
       ]
     },
@@ -65,20 +65,20 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "MPA (15 Dec): NAB 'now expects the Reserve Bank of Australia (RBA) to cut the cash rate by 100 basis points in 2027. Its economists see easing starting in May, rather than August'; 'NAB therefore considers a February cut a stretch', and cuts could slip to the second half of 2027 if the labour market stays balanced or housing picks up. The Adviser / The Nightly (14 Dec): four cuts taking the cash rate to 3.85% by end-2027, citing 'growing evidence that slowing in the economy picked up pace in Q4 2026'. Earlier (9 Dec): 50bp of cuts from August 2027",
-      "as_of": "2026-12-15",
+      "note": "The Adviser (17 Dec, after the November jobs data): NAB reaffirmed 'We expect 100bp of cuts next year, beginning in May', with unemployment rising to about 5.5% by early 2028. Australian Broker / Fixed Income News (15 Dec): NAB 'does not expect a move at the February or March meetings'; four 25bp cuts take the cash rate from 4.85% to 3.85% by end-2027 (previously 50bp from August). MPA (15 Dec): cuts could slip to H2 2027 if the labour market stays balanced or housing picks up",
+      "as_of": "2026-12-17",
       "sources": [
         {
-          "label": "MPA, 15 Dec",
-          "url": "https://www.mpamag.com/au/news/general/nab-makes-sharply-dovish-turn-in-rba-outlook/601012"
+          "label": "The Adviser, 17 Dec",
+          "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment"
         },
         {
-          "label": "The Adviser, 14 Dec",
-          "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
+          "label": "Australian Broker, 15 Dec",
+          "url": "https://www.brokernews.com.au/news/breaking-news/nab-breaks-from-pack-with-fourcut-call-290481.aspx"
         },
         {
-          "label": "The Nightly, 14 Dec",
-          "url": "https://thenightly.com.au/australia/interest-rates-nab-predicts-four-rba-cuts-in-2027-starting-in-may-as-unemployment-rises-c-23294541"
+          "label": "Fixed Income News, 15 Dec",
+          "url": "https://www.fixedincomenews.com.au/nab-brings-forward-rba-cut-call-to-may-as-australian-10-year-yield-hits-nine-month-low/"
         }
       ]
     },
@@ -92,9 +92,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (14 Dec): ANZ still expects 25bp cuts in June and August 2027 (to 4.35%), then another in early 2028; The Nightly (14 Dec): cash rate to 4.1% by February 2028. Broker Daily (9 Dec): Adam Boyton, 'we expect the RBA to cut the cash rate in June 2027 by 25 bp'. MPA (8 Dec): economy softening 'potentially quite quickly'. February hold inferred",
-      "as_of": "2026-12-14",
+      "note": "The Adviser (17 Dec, after the November jobs data): 'we continue to expect the RBA to deliver its first rate cut in June next year', with unemployment at 5.6% by end-2027. Earlier (14 Dec): 25bp cuts in June and August 2027 (to 4.35%), then another in early 2028. Broker Daily (9 Dec): Adam Boyton, 'we expect the RBA to cut the cash rate in June 2027 by 25 bp'. February hold inferred",
+      "as_of": "2026-12-17",
       "sources": [
+        {
+          "label": "The Adviser, 17 Dec",
+          "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment"
+        },
         {
           "label": "The Adviser, 14 Dec",
           "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
@@ -102,10 +106,6 @@
         {
           "label": "The Nightly, 14 Dec",
           "url": "https://thenightly.com.au/australia/interest-rates-nab-predicts-four-rba-cuts-in-2027-starting-in-may-as-unemployment-rises-c-23294541"
-        },
-        {
-          "label": "Broker Daily, 9 Dec",
-          "url": "https://www.brokerdaily.au/lender/22344-major-banks-confirm-when-we-can-expect-rate-cuts"
         }
       ]
     },
@@ -115,14 +115,18 @@
       "call": "no change",
       "next_change": {
         "month": "2027-08",
-        "label": "Around August 2027",
+        "label": "Around mid-2027",
         "direction": "cut",
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "Shane Oliver (AMP weekly update, 11 Dec, after the RBA held on 8 Dec): the RBA will 'probably be on hold through the first half of next year' and 'will be able to start cutting around August' as weak growth, rising unemployment and cooling inflation take hold. (The page gives the hold level as 3.85%, apparently a typo for 4.85%.) Earlier (4 Dec): expected a hold in December with 'a mild tightening bias for now'. 25bp cut size assumed. February 2027 hold inferred (on hold 'through the first half of next year')",
-      "as_of": "2026-12-11",
+      "note": "The Adviser (17 Dec, after the November jobs data): Shane Oliver, 'we think that the next move from the Reserve Bank will be a cut, commencing around midyear 2027', and says a recession is likely. AMP weekly update (11 Dec): the RBA will 'probably be on hold through the first half of next year' and 'will be able to start cutting around August'. Oliver's Insights (8 Dec): hold at 4.85% into H2; a recession or crisis would bring the first cut into H1 2027. 25bp cut size assumed; February 2027 hold inferred",
+      "as_of": "2026-12-17",
       "sources": [
+        {
+          "label": "The Adviser, 17 Dec",
+          "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment"
+        },
         {
           "label": "AMP weekly update, 11 Dec",
           "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-11-12-2026"
@@ -130,10 +134,6 @@
         {
           "label": "AMP weekly update, 4 Dec",
           "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-4-12-2026-amp"
-        },
-        {
-          "label": "Livewire (AMP weekly), 27 Nov",
-          "url": "https://www.livewiremarkets.com/wires/shares-bounce-as-huang-returns-to-nvidia-but-the-correction-may-not-be-over"
         }
       ]
     },
