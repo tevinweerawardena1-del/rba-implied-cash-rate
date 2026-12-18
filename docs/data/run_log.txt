@@ -1,6 +1,6 @@
 RBA schedule: {2026: 8, 2027: 8, 2028: 8}
 ASX scrape attempt 1
-Futures as at 2026-12-17: 18 contracts
+Futures as at 2026-12-18: 18 contracts
 RBA F1: 17 columns
    - 'Cash Rate Target': 2011-01-04 to 2026-12-17
    - 'Change in the Cash Rate Target': 2011-11-02 to 2026-11-04
@@ -21,11 +21,11 @@ RBA F1: 17 columns
    - '6- month Treasury Note': 2011-03-10 to 2011-03-25
 RBA cash rate page: latest 2026-12-09 = 4.85%
 RBA F2: 5 columns
-   - 'Australian Government 2 year bond': 2013-09-02 to 2026-12-09
-   - 'Australian Government 3 year bond': 2013-09-02 to 2026-12-09
-   - 'Australian Government 5 year bond': 2013-09-02 to 2026-12-09
-   - 'Australian Government 10 year bond': 2013-05-20 to 2026-12-09
-   - 'Australian Government Indexed Bond': 2014-11-20 to 2026-12-09
+   - 'Australian Government 2 year bond': 2013-09-02 to 2026-12-16
+   - 'Australian Government 3 year bond': 2013-09-02 to 2026-12-16
+   - 'Australian Government 5 year bond': 2013-09-02 to 2026-12-16
+   - 'Australian Government 10 year bond': 2013-05-20 to 2026-12-16
+   - 'Australian Government Indexed Bond': 2014-11-20 to 2026-12-16
    F16 header: ['F16 INDICATIVE MID RATES OF SELECTED AUSTRALIAN GOVERNMENT SECURITIES']
    F16 header: ['Title', 'Treasury Bond', 'Treasury Bond', 'Treasury Bond']
    F16 header: ['Description', 'Treasury Bond 119 6.25% 15-Apr-2015', 'Treasury Bond 134 4.75% 21-Oct-2015', 'Treasury Bond 130 4.75% 15-Jun-2016']
@@ -35,33 +35,33 @@ RBA F2: 5 columns
    F16 header: []
    F16 header: []
    F16 header: ['Source', 'RBA', 'RBA', 'RBA']
-   F16 header: ['Publication date', '11-Dec-2026', '11-Dec-2026', '11-Dec-2026']
+   F16 header: ['Publication date', '18-Dec-2026', '18-Dec-2026', '18-Dec-2026']
    F16 header: ['Series ID', 'FCMYAPR15D', 'FCMYOCT15D', 'FCMYJUN16D']
 RBA F16: 53 nominal bonds, maturities 2015-04-15 to 2057-06-21
 FRED DEXUSAL: 14021 obs to 2026-12-11
 RBA F11.1: 23 columns
-   - 'A$1=USD': 2023-01-03 to 2026-12-17
-   - 'Trade-weighted Index May 1970 = 100': 2023-01-03 to 2026-12-17
-   - 'A$1=CNY': 2023-01-03 to 2026-12-17
-   - 'A$1=JPY': 2023-01-03 to 2026-12-17
-   - 'A$1=EUR': 2023-01-03 to 2026-12-17
-   - 'A$1=KRW': 2023-01-03 to 2026-12-17
-   - 'A$1=GBP': 2023-01-03 to 2026-12-17
-   - 'A$1=SGD': 2023-01-03 to 2026-12-17
-   - 'A$1=INR': 2023-01-03 to 2026-12-17
-   - 'A$1=THB': 2023-01-03 to 2026-12-17
-   - 'A$1=NZD': 2023-01-03 to 2026-12-17
-   - 'A$1=TWD': 2023-01-03 to 2026-12-17
-   - 'A$1=MYR': 2023-01-03 to 2026-12-17
-   - 'A$1=IDR': 2023-01-03 to 2026-12-17
-   - 'A$1=VND': 2023-01-03 to 2026-12-17
-   - 'A$1=PGK': 2026-01-07 to 2026-12-17
-   - 'A$1=HKD': 2023-01-03 to 2026-12-17
-   - 'A$1=CAD': 2023-12-21 to 2026-12-17
-   - 'A$1=CHF': 2023-01-03 to 2026-12-17
-   - 'A$1=PHP': 2023-01-03 to 2026-12-17
-   - 'A$1=SDR': 2023-01-03 to 2026-12-17
-AUD/USD: FRED to 2026-12-11, RBA to 2026-12-17, combined to 2026-12-17
+   - 'A$1=USD': 2023-01-03 to 2026-12-18
+   - 'Trade-weighted Index May 1970 = 100': 2023-01-03 to 2026-12-18
+   - 'A$1=CNY': 2023-01-03 to 2026-12-18
+   - 'A$1=JPY': 2023-01-03 to 2026-12-18
+   - 'A$1=EUR': 2023-01-03 to 2026-12-18
+   - 'A$1=KRW': 2023-01-03 to 2026-12-18
+   - 'A$1=GBP': 2023-01-03 to 2026-12-18
+   - 'A$1=SGD': 2023-01-03 to 2026-12-18
+   - 'A$1=INR': 2023-01-03 to 2026-12-18
+   - 'A$1=THB': 2023-01-03 to 2026-12-18
+   - 'A$1=NZD': 2023-01-03 to 2026-12-18
+   - 'A$1=TWD': 2023-01-03 to 2026-12-18
+   - 'A$1=MYR': 2023-01-03 to 2026-12-18
+   - 'A$1=IDR': 2023-01-03 to 2026-12-18
+   - 'A$1=VND': 2023-01-03 to 2026-12-18
+   - 'A$1=PGK': 2026-01-07 to 2026-12-18
+   - 'A$1=HKD': 2023-01-03 to 2026-12-18
+   - 'A$1=CAD': 2023-12-21 to 2026-12-18
+   - 'A$1=CHF': 2023-01-03 to 2026-12-18
+   - 'A$1=PHP': 2023-01-03 to 2026-12-18
+   - 'A$1=SDR': 2023-01-03 to 2026-12-18
+AUD/USD: FRED to 2026-12-11, RBA to 2026-12-18, combined to 2026-12-18
 FRED DGS2: 12632 obs to 2026-12-16
 FRED DGS10: 16224 obs to 2026-12-16
 FRED THREEFY10: 9222 obs to 2026-12-11
@@ -87,21 +87,21 @@ RBA G1: 20 columns
    - 'Quarterly non-tradables inflation – excluding interest charges, indirect deposit and loan facilities and tax changes': 1982-06-30 to 2026-09-30
    - 'Quarterly weighted median inflation  – excluding interest charges and tax changes': 1982-06-30 to 2026-09-30
    - 'Quarterly trimmed mean inflation  – excluding interest charges and tax changes': 1982-06-30 to 2026-09-30
-   - H5 'Labour force' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Participation rate' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Part-time employment' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Full-time employment' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Employment' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Year-ended employment growth' [Seasonally adjusted]: 1979-02-28 to 2026-10-31
-   - H5 'Year-ended employment trend growth' [Trend]: 1979-02-28 to 2026-10-31
-   - H5 'Employment to population ratio' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Unemployment' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Unemployment rate' [Seasonally adjusted]: 1978-02-28 to 2026-10-31
-   - H5 'Unemployment rate trend' [Trend]: 1978-02-28 to 2026-10-31
-   - H5 'Hours worked' [Seasonally adjusted]: 1978-07-31 to 2026-10-31
-   - H5 'Hours worked trend' [Trend]: 1978-07-31 to 2026-10-31
-   - H5 'Year-ended hours worked trend growth' [Trend]: 1979-07-31 to 2026-10-31
-   - H5 'Average hours worked trend' [Trend]: 1978-07-31 to 2026-10-31
+   - H5 'Labour force' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Participation rate' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Part-time employment' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Full-time employment' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Employment' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Year-ended employment growth' [Seasonally adjusted]: 1979-02-28 to 2026-11-30
+   - H5 'Year-ended employment trend growth' [Trend]: 1979-02-28 to 2026-11-30
+   - H5 'Employment to population ratio' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Unemployment' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Unemployment rate' [Seasonally adjusted]: 1978-02-28 to 2026-11-30
+   - H5 'Unemployment rate trend' [Trend]: 1978-02-28 to 2026-11-30
+   - H5 'Hours worked' [Seasonally adjusted]: 1978-07-31 to 2026-11-30
+   - H5 'Hours worked trend' [Trend]: 1978-07-31 to 2026-11-30
+   - H5 'Year-ended hours worked trend growth' [Trend]: 1979-07-31 to 2026-11-30
+   - H5 'Average hours worked trend' [Trend]: 1978-07-31 to 2026-11-30
    - H5 'Job vacancies' [Seasonally adjusted]: 1979-05-31 to 2026-08-31
    - H5 'Private sector job vacancies' [Seasonally adjusted]: 1979-05-31 to 2026-08-31
    - H5 'Vacancies to labour force ratio' [Seasonally adjusted]: 1979-05-31 to 2026-08-31
@@ -109,21 +109,21 @@ RBA H5 unemployment: using 'Unemployment rate' [Seasonally adjusted]
 ABS unemployment rate: 2026-11-30 = 4.8%
 ABS CPI trimmed: 2026-10-31 = 3.8
 ABS CPI headline: 2026-10-31 = 4.9
-Unemployment to 2026-11-30 (4.8%), trimmed mean to 2026-10-31 (3.8%) [RBA H5 to 2026-10-31, G1 to 2026-09-30]
-  2027-02-09: 4.835%  (-1.5bp, formula)
-  2027-03-23: 4.780%  (-5.5bp, clean-month)
-  2027-05-04: 4.682%  (-9.8bp, formula)
-  2027-06-22: 4.590%  (-9.2bp, clean-month)
-  2027-08-10: 4.479%  (-11.1bp, formula)
-  2027-09-28: 4.405%  (-7.4bp, clean-month)
-  2027-11-02: 4.309%  (-9.6bp, formula)
-  2027-12-14: 4.270%  (-3.9bp, clean-month)
-  2028-02-08: 4.173%  (-9.7bp, formula)
-  2028-03-28: 4.135%  (-3.8bp, clean-month)
-  2028-05-02: 4.103%  (-3.2bp, formula)
+Unemployment to 2026-11-30 (4.8%), trimmed mean to 2026-10-31 (3.8%) [RBA H5 to 2026-11-30, G1 to 2026-09-30]
+  2027-02-09: 4.828%  (-2.2bp, formula)
+  2027-03-23: 4.785%  (-4.3bp, clean-month)
+  2027-05-04: 4.699%  (-8.6bp, formula)
+  2027-06-22: 4.610%  (-8.9bp, clean-month)
+  2027-08-10: 4.499%  (-11.1bp, formula)
+  2027-09-28: 4.435%  (-6.4bp, clean-month)
+  2027-11-02: 4.355%  (-8.0bp, formula)
+  2027-12-14: 4.310%  (-4.5bp, clean-month)
+  2028-02-08: 4.213%  (-9.7bp, formula)
+  2028-03-28: 4.180%  (-3.3bp, clean-month)
+  2028-05-02: 4.153%  (-2.7bp, formula)
 Term premium: {'date': '2026-12-11', 'yield10': 4.9239, 'expected': 4.0765, 'tp_kw': 0.8474}
 Taylor: {'date': '2026-11-30', 'cash_rate': 4.85, 'taylor': 4.9, 'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.8} {'next_month': '2026-12-31', 'taylor_next_month': 4.9, 'smoothed_next_meeting': 4.854, 'smoothed_change_bp': 0.4, 'gap_bp': 5.0, 'rho_per_meeting': 0.922, 'inputs': {'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.8, 'unemployment_asof': '2026-11-30'}}
-Forwards 2692 days, fly 2755, real 64 quarters, US 6742
-Health: {"checked": "2026-12-18", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-12-17", "RBA cash rate & bank bills (F1)": "2026-12-17", "RBA bond yields (F2)": "2026-12-09", "RBA bond lines (F16)": "2026-12-09", "AUD/USD": "2026-12-17", "US 2-year Treasury": "2026-12-16", "US 10-year Treasury": "2026-12-16", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-11-30", "US term premium (Kim-Wright)": "2026-12-11"}}
+Forwards 2697 days, fly 2760, real 64 quarters, US 6742
+Health: {"checked": "2026-12-18", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-12-18", "RBA cash rate & bank bills (F1)": "2026-12-17", "RBA bond yields (F2)": "2026-12-16", "RBA bond lines (F16)": "2026-12-16", "AUD/USD": "2026-12-18", "US 2-year Treasury": "2026-12-16", "US 10-year Treasury": "2026-12-16", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-11-30", "US term premium (Kim-Wright)": "2026-12-11"}}
 Status: {"RBA meeting schedule": "ok", "ASX futures": "ok", "RBA F1": "ok", "RBA cash rate page": "ok", "RBA F2": "ok", "RBA F16": "ok", "FRED AUD/USD": "ok", "RBA AUD/USD (F11.1)": "ok", "FRED US 2y": "ok", "FRED US 10y": "ok", "FRED Kim-Wright 10y yield": "ok", "FRED Kim-Wright term premium": "ok", "RBA G1 (CPI)": "ok", "RBA H5 (unemployment)": "ok", "ABS unemployment (Labour Force)": "ok", "ABS monthly CPI": "ok"}
-Wrote charts: horizons=511 money=997 bonds=2755 fx=2238
+Wrote charts: horizons=512 money=997 bonds=2760 fx=2239
