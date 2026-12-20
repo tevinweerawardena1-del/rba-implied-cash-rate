@@ -114,15 +114,18 @@
       "next_meeting": "2027-02-09",
       "call": "no change",
       "next_change": {
-        "month": "2027-08",
-        "label": "Around mid-2027",
+        "month": "2027-05",
         "direction": "cut",
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "The Adviser (17 Dec, after the November jobs data): Shane Oliver, 'we think that the next move from the Reserve Bank will be a cut, commencing around midyear 2027', and says a recession is likely. AMP weekly update (11 Dec): the RBA will 'probably be on hold through the first half of next year' and 'will be able to start cutting around August'. Oliver's Insights (8 Dec): hold at 4.85% into H2; a recession or crisis would bring the first cut into H1 2027. 25bp cut size assumed; February 2027 hold inferred",
-      "as_of": "2026-12-17",
+      "note": "AMP weekly update (18 Dec): Shane Oliver now expects the RBA 'to leave rates on hold for the first few months of 2027' and then deliver 'four 0.25% rate cuts' from May, 'taking the cash rate to 3.85% by year end' (previously first cut around August). The Adviser (17 Dec): 'the next move from the Reserve Bank will be a cut, commencing around midyear 2027', with a recession likely. February 2027 hold inferred from the hold through the first few months of 2027",
+      "as_of": "2026-12-18",
       "sources": [
+        {
+          "label": "AMP weekly update, 18 Dec",
+          "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-18-12-2026-amp"
+        },
         {
           "label": "The Adviser, 17 Dec",
           "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment"
@@ -130,10 +133,6 @@
         {
           "label": "AMP weekly update, 11 Dec",
           "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-11-12-2026"
-        },
-        {
-          "label": "AMP weekly update, 4 Dec",
-          "url": "https://www.amp.com.au/resources/insights-hub/weekly-market-update-4-12-2026-amp"
         }
       ]
     },
