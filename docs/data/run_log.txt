@@ -1,6 +1,6 @@
 RBA schedule: {2026: 8, 2027: 8, 2028: 8}
 ASX scrape attempt 1
-Futures as at 2026-12-22: 18 contracts
+Futures as at 2026-12-23: 18 contracts
 RBA F1: 17 columns
    - 'Cash Rate Target': 2011-01-04 to 2026-12-22
    - 'Change in the Cash Rate Target': 2011-11-02 to 2026-11-04
@@ -40,28 +40,28 @@ RBA F2: 5 columns
 RBA F16: 53 nominal bonds, maturities 2015-04-15 to 2057-06-21
 FRED DEXUSAL: 14026 obs to 2026-12-18
 RBA F11.1: 23 columns
-   - 'A$1=USD': 2023-01-03 to 2026-12-22
-   - 'Trade-weighted Index May 1970 = 100': 2023-01-03 to 2026-12-22
-   - 'A$1=CNY': 2023-01-03 to 2026-12-22
-   - 'A$1=JPY': 2023-01-03 to 2026-12-22
-   - 'A$1=EUR': 2023-01-03 to 2026-12-22
-   - 'A$1=KRW': 2023-01-03 to 2026-12-22
-   - 'A$1=GBP': 2023-01-03 to 2026-12-22
-   - 'A$1=SGD': 2023-01-03 to 2026-12-22
-   - 'A$1=INR': 2023-01-03 to 2026-12-22
-   - 'A$1=THB': 2023-01-03 to 2026-12-22
-   - 'A$1=NZD': 2023-01-03 to 2026-12-22
-   - 'A$1=TWD': 2023-01-03 to 2026-12-22
-   - 'A$1=MYR': 2023-01-03 to 2026-12-22
-   - 'A$1=IDR': 2023-01-03 to 2026-12-22
-   - 'A$1=VND': 2023-01-03 to 2026-12-22
-   - 'A$1=PGK': 2026-01-07 to 2026-12-22
-   - 'A$1=HKD': 2023-01-03 to 2026-12-22
-   - 'A$1=CAD': 2023-12-21 to 2026-12-22
-   - 'A$1=CHF': 2023-01-03 to 2026-12-22
-   - 'A$1=PHP': 2023-01-03 to 2026-12-22
-   - 'A$1=SDR': 2023-01-03 to 2026-12-22
-AUD/USD: FRED to 2026-12-18, RBA to 2026-12-22, combined to 2026-12-22
+   - 'A$1=USD': 2023-01-03 to 2026-12-23
+   - 'Trade-weighted Index May 1970 = 100': 2023-01-03 to 2026-12-23
+   - 'A$1=CNY': 2023-01-03 to 2026-12-23
+   - 'A$1=JPY': 2023-01-03 to 2026-12-23
+   - 'A$1=EUR': 2023-01-03 to 2026-12-23
+   - 'A$1=KRW': 2023-01-03 to 2026-12-23
+   - 'A$1=GBP': 2023-01-03 to 2026-12-23
+   - 'A$1=SGD': 2023-01-03 to 2026-12-23
+   - 'A$1=INR': 2023-01-03 to 2026-12-23
+   - 'A$1=THB': 2023-01-03 to 2026-12-23
+   - 'A$1=NZD': 2023-01-03 to 2026-12-23
+   - 'A$1=TWD': 2023-01-03 to 2026-12-23
+   - 'A$1=MYR': 2023-01-03 to 2026-12-23
+   - 'A$1=IDR': 2023-01-03 to 2026-12-23
+   - 'A$1=VND': 2023-01-03 to 2026-12-23
+   - 'A$1=PGK': 2026-01-07 to 2026-12-23
+   - 'A$1=HKD': 2023-01-03 to 2026-12-23
+   - 'A$1=CAD': 2023-12-21 to 2026-12-23
+   - 'A$1=CHF': 2023-01-03 to 2026-12-23
+   - 'A$1=PHP': 2023-01-03 to 2026-12-23
+   - 'A$1=SDR': 2023-01-03 to 2026-12-23
+AUD/USD: FRED to 2026-12-18, RBA to 2026-12-23, combined to 2026-12-23
 FRED DGS2: 12635 obs to 2026-12-21
 FRED DGS10: 16227 obs to 2026-12-21
 FRED THREEFY10: 9227 obs to 2026-12-18
@@ -106,24 +106,57 @@ RBA G1: 20 columns
    - H5 'Private sector job vacancies' [Seasonally adjusted]: 1979-05-31 to 2026-08-31
    - H5 'Vacancies to labour force ratio' [Seasonally adjusted]: 1979-05-31 to 2026-08-31
 RBA H5 unemployment: using 'Unemployment rate' [Seasonally adjusted]
-ABS unemployment rate: 2026-11-30 = 4.8%
-ABS CPI trimmed: 2026-10-31 = 3.8
-ABS CPI headline: 2026-10-31 = 4.9
+ABS unemployment (Labour Force) failed: HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://data.api.abs.gov.au/rest/data/ABS,LF,1.0.0/M13.3.1599.20.AUS.M?startPeriod=2010-01&format=csv
+Traceback (most recent call last):
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/update.py", line 78, in try_step
+    out = fn()
+          ^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 237, in fetch_abs_unemployment
+    df = fetch_abs(*ABS_UNEMPLOYMENT)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 230, in fetch_abs
+    df = pd.read_csv(io.StringIO(http_get(ABS_API.format(flow=flow, key=key, start=start))))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 80, in http_get
+    raise last
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 70, in http_get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://data.api.abs.gov.au/rest/data/ABS,LF,1.0.0/M13.3.1599.20.AUS.M?startPeriod=2010-01&format=csv
+ABS monthly CPI failed: HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://data.api.abs.gov.au/rest/data/ABS,CPI,2.0.0/3.999902+10001.10+20.50.M?startPeriod=2010-01&format=csv
+Traceback (most recent call last):
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/update.py", line 78, in try_step
+    out = fn()
+          ^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 245, in fetch_abs_cpi
+    df = fetch_abs(*ABS_CPI)
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 230, in fetch_abs
+    df = pd.read_csv(io.StringIO(http_get(ABS_API.format(flow=flow, key=key, start=start))))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 80, in http_get
+    raise last
+  File "/home/runner/work/rba-implied-cash-rate/rba-implied-cash-rate/scripts/sources.py", line 70, in http_get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://data.api.abs.gov.au/rest/data/ABS,CPI,2.0.0/3.999902+10001.10+20.50.M?startPeriod=2010-01&format=csv
 Unemployment to 2026-11-30 (4.8%), trimmed mean to 2026-10-31 (3.8%) [RBA H5 to 2026-11-30, G1 to 2026-09-30]
   2027-02-09: 4.828%  (-2.2bp, formula)
-  2027-03-23: 4.795%  (-3.3bp, clean-month)
-  2027-05-04: 4.703%  (-9.2bp, formula)
-  2027-06-22: 4.635%  (-6.8bp, clean-month)
-  2027-08-10: 4.532%  (-10.3bp, formula)
-  2027-09-28: 4.460%  (-7.2bp, clean-month)
-  2027-11-02: 4.385%  (-7.5bp, formula)
-  2027-12-14: 4.340%  (-4.5bp, clean-month)
-  2028-02-08: 4.243%  (-9.7bp, formula)
-  2028-03-28: 4.200%  (-4.3bp, clean-month)
-  2028-05-02: 4.173%  (-2.7bp, formula)
+  2027-03-23: 4.805%  (-2.3bp, clean-month)
+  2027-05-04: 4.736%  (-6.9bp, formula)
+  2027-06-22: 4.685%  (-5.1bp, clean-month)
+  2027-08-10: 4.589%  (-9.6bp, formula)
+  2027-09-28: 4.520%  (-6.9bp, clean-month)
+  2027-11-02: 4.429%  (-9.1bp, formula)
+  2027-12-14: 4.390%  (-3.9bp, clean-month)
+  2028-02-08: 4.293%  (-9.7bp, formula)
+  2028-03-28: 4.250%  (-4.3bp, clean-month)
+  2028-05-02: 4.223%  (-2.7bp, formula)
 Term premium: {'date': '2026-12-18', 'yield10': 5.008, 'expected': 4.1301, 'tp_kw': 0.8779}
 Taylor: {'date': '2026-11-30', 'cash_rate': 4.85, 'taylor': 4.9, 'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.8} {'next_month': '2026-12-31', 'taylor_next_month': 4.9, 'smoothed_next_meeting': 4.854, 'smoothed_change_bp': 0.4, 'gap_bp': 5.0, 'rho_per_meeting': 0.922, 'inputs': {'inflation': 3.8, 'inflation_asof': '2026-10-31', 'unemployment': 4.8, 'unemployment_asof': '2026-11-30'}}
 Forwards 2697 days, fly 2760, real 64 quarters, US 6745
-Health: {"checked": "2026-12-23", "warnings": [], "notes": [], "failed_steps": [], "last_dates": {"ASX futures": "2026-12-22", "RBA cash rate & bank bills (F1)": "2026-12-22", "RBA bond yields (F2)": "2026-12-16", "RBA bond lines (F16)": "2026-12-16", "AUD/USD": "2026-12-22", "US 2-year Treasury": "2026-12-21", "US 10-year Treasury": "2026-12-21", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-11-30", "US term premium (Kim-Wright)": "2026-12-18"}}
-Status: {"RBA meeting schedule": "ok", "ASX futures": "ok", "RBA F1": "ok", "RBA cash rate page": "ok", "RBA F2": "ok", "RBA F16": "ok", "FRED AUD/USD": "ok", "RBA AUD/USD (F11.1)": "ok", "FRED US 2y": "ok", "FRED US 10y": "ok", "FRED Kim-Wright 10y yield": "ok", "FRED Kim-Wright term premium": "ok", "RBA G1 (CPI)": "ok", "RBA H5 (unemployment)": "ok", "ABS unemployment (Labour Force)": "ok", "ABS monthly CPI": "ok"}
-Wrote charts: horizons=514 money=1000 bonds=2760 fx=2241
+Health: {"checked": "2026-12-23", "warnings": [], "notes": [], "failed_steps": ["ABS unemployment (Labour Force)", "ABS monthly CPI"], "last_dates": {"ASX futures": "2026-12-23", "RBA cash rate & bank bills (F1)": "2026-12-22", "RBA bond yields (F2)": "2026-12-16", "RBA bond lines (F16)": "2026-12-16", "AUD/USD": "2026-12-23", "US 2-year Treasury": "2026-12-21", "US 10-year Treasury": "2026-12-21", "CPI (RBA G1 / ABS)": "2026-10-31", "Unemployment (RBA H5 / ABS)": "2026-11-30", "US term premium (Kim-Wright)": "2026-12-18"}}
+Status: {"RBA meeting schedule": "ok", "ASX futures": "ok", "RBA F1": "ok", "RBA cash rate page": "ok", "RBA F2": "ok", "RBA F16": "ok", "FRED AUD/USD": "ok", "RBA AUD/USD (F11.1)": "ok", "FRED US 2y": "ok", "FRED US 10y": "ok", "FRED Kim-Wright 10y yield": "ok", "FRED Kim-Wright term premium": "ok", "RBA G1 (CPI)": "ok", "RBA H5 (unemployment)": "ok", "ABS unemployment (Labour Force)": "failed: HTTPError", "ABS monthly CPI": "failed: HTTPError"}
+Wrote charts: horizons=515 money=1000 bonds=2760 fx=2242
