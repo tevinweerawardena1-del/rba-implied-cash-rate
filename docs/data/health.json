@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "warnings": [],
   "notes": [],
   "failed_steps": [
@@ -7,11 +7,11 @@
     "ABS monthly CPI"
   ],
   "last_dates": {
-    "ASX futures": "2026-12-24",
+    "ASX futures": "2026-12-29",
     "RBA cash rate & bank bills (F1)": "2026-12-24",
     "RBA bond yields (F2)": "2026-12-23",
     "RBA bond lines (F16)": "2026-12-23",
-    "AUD/USD": "2026-12-24",
+    "AUD/USD": "2026-12-29",
     "US 2-year Treasury": "2026-12-24",
     "US 10-year Treasury": "2026-12-24",
     "CPI (RBA G1 / ABS)": "2026-10-31",
