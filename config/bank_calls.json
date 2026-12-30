@@ -38,9 +38,13 @@
         "size_bp": 25,
         "rate_after": 4.6
       },
-      "note": "IBTimes (22 Dec, after the December RBA minutes): 'Westpac economists still expect the first rate cut in August 2027'. StockWire X (17 Dec, after the November jobs data): Luci Ellis 'still expects the first move around August'; two cuts in 2027. Australian Broker (15 Dec): two cuts in 2027 leave the cash rate at 4.35%. February hold inferred",
-      "as_of": "2026-12-22",
+      "note": "Bushletter (28 Dec): Westpac reaffirmed 'the first cut in August 2027 followed by a gradual easing cycle'. IBTimes (22 Dec, after the December RBA minutes): 'Westpac economists still expect the first rate cut in August 2027'. StockWire X (17 Dec, after the November jobs data): Luci Ellis 'still expects the first move around August'; two cuts in 2027 leave the cash rate at 4.35%. February hold inferred",
+      "as_of": "2026-12-28",
       "sources": [
+        {
+          "label": "Bushletter, 28 Dec",
+          "url": "https://www.bushletter.com/westpac-expects-borrowers-to-wait-until-august-for-a-rate-cut/"
+        },
         {
           "label": "IBTimes, 22 Dec",
           "url": "https://www.ibtimes.com.au/australian-investor-key-dates-2027-1881530"
@@ -48,10 +52,6 @@
         {
           "label": "StockWire X, 17 Dec",
           "url": "https://stockwirex.com/analysis/rba-rate-cut-outlook-weak-jobs-december-2026/"
-        },
-        {
-          "label": "Australian Broker, 15 Dec",
-          "url": "https://www.brokernews.com.au/news/breaking-news/nab-breaks-from-pack-with-fourcut-call-290481.aspx"
         }
       ]
     },
